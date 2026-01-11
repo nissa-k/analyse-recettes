@@ -86,3 +86,4 @@ Karadag Nissa
 
 Projet pédagogique réalisé dans le cadre d’un travail pratique.  
 Utilisation libre à des fins éducatives.
+Licence MIT.
